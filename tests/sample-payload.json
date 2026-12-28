@@ -1,0 +1,295 @@
+{
+  "project": "vb-e2e-wp",
+  "source": "wp-plugin",
+  "prune": true,
+  "components": [
+    {
+      "externalId": "vb-e2e-wp/wp/site/core",
+      "name": "WordPress",
+      "kind": "wordpress",
+      "version": "7.2",
+      "keys": [
+        {
+          "kind": "wordpress",
+          "ecosystem": "wordpress-core",
+          "package": "wordpress"
+        }
+      ],
+      "location": "http://vb-e2e-wp",
+      "tags": [
+        "wordpress"
+      ],
+      "eol": {
+        "product": "wordpress",
+        "cycle": "7.2"
+      }
+    },
+    {
+      "externalId": "vb-e2e-wp/wp/site/plugin/akismet",
+      "name": "Akismet Anti-spam: Spam Protection",
+      "kind": "wordpress",
+      "version": "5.7.2",
+      "keys": [
+        {
+          "kind": "wordpress",
+          "ecosystem": "wordpress-plugin",
+          "package": "akismet"
+        }
+      ],
+      "location": "http://vb-e2e-wp",
+      "tags": [
+        "wordpress",
+        "wp-plugin",
+        "inactive"
+      ]
+    },
+    {
+      "externalId": "vb-e2e-wp/wp/site/plugin/classic-editor",
+      "name": "Classic Editor",
+      "kind": "wordpress",
+      "version": "1.7.0",
+      "keys": [
+        {
+          "kind": "wordpress",
+          "ecosystem": "wordpress-plugin",
+          "package": "classic-editor"
+        }
+      ],
+      "location": "http://vb-e2e-wp",
+      "tags": [
+        "wordpress",
+        "wp-plugin"
+      ]
+    },
+    {
+      "externalId": "vb-e2e-wp/wp/site/plugin/hello",
+      "name": "Hello Dolly",
+      "kind": "wordpress",
+      "version": "1.7.2",
+      "keys": [
+        {
+          "kind": "wordpress",
+          "ecosystem": "wordpress-plugin",
+          "package": "hello"
+        }
+      ],
+      "location": "http://vb-e2e-wp",
+      "tags": [
+        "wordpress",
+        "wp-plugin",
+        "inactive"
+      ]
+    },
+    {
+      "externalId": "vb-e2e-wp/wp/site/plugin/query-monitor",
+      "name": "Query Monitor",
+      "kind": "wordpress",
+      "version": "4.2.0",
+      "keys": [
+        {
+          "kind": "wordpress",
+          "ecosystem": "wordpress-plugin",
+          "package": "query-monitor"
+        }
+      ],
+      "location": "http://vb-e2e-wp",
+      "tags": [
+        "wordpress",
+        "wp-plugin",
+        "inactive"
+      ]
+    },
+    {
+      "externalId": "vb-e2e-wp/wp/site/plugin/versionbell-reporter",
+      "name": "VersionBell Reporter",
+      "kind": "wordpress",
+      "version": "0.4.0",
+      "keys": [
+        {
+          "kind": "wordpress",
+          "ecosystem": "wordpress-plugin",
+          "package": "versionbell-reporter"
+        }
+      ],
+      "location": "http://vb-e2e-wp",
+      "tags": [
+        "wordpress",
+        "wp-plugin"
+      ]
+    },
+    {
+      "externalId": "vb-e2e-wp/wp/site/mu-plugin/vb-e2e-sample",
+      "name": "VersionBell E2E Sample MU",
+      "kind": "wordpress",
+      "version": "1.2.3",
+      "keys": [
+        {
+          "kind": "wordpress",
+          "ecosystem": "wordpress-plugin",
+          "package": "vb-e2e-sample"
+        }
+      ],
+      "location": "http://vb-e2e-wp",
+      "tags": [
+        "wordpress",
+        "wp-plugin",
+        "mu-plugin"
+      ]
+    },
+    {
+      "externalId": "vb-e2e-wp/wp/site/theme/ipsum",
+      "name": "Ipsum",
+      "kind": "wordpress",
+      "version": "1.0",
+      "keys": [
+        {
+          "kind": "wordpress",
+          "ecosystem": "wordpress-theme",
+          "package": "ipsum"
+        }
+      ],
+      "location": "http://vb-e2e-wp",
+      "tags": [
+        "wordpress",
+        "wp-theme",
+        "inactive"
+      ]
+    },
+    {
+      "externalId": "vb-e2e-wp/wp/site/theme/twentytwelve",
+      "name": "Twenty Twelve",
+      "kind": "wordpress",
+      "version": "4.9",
+      "keys": [
+        {
+          "kind": "wordpress",
+          "ecosystem": "wordpress-theme",
+          "package": "twentytwelve"
+        }
+      ],
+      "location": "http://vb-e2e-wp",
+      "tags": [
+        "wordpress",
+        "wp-theme",
+        "page-folder",
+        "inactive"
+      ]
+    },
+    {
+      "externalId": "vb-e2e-wp/wp/site/theme/twentytwentyfive",
+      "name": "Twenty Twenty-Five",
+      "kind": "wordpress",
+      "version": "1.6",
+      "keys": [
+        {
+          "kind": "wordpress",
+          "ecosystem": "wordpress-theme",
+          "package": "twentytwentyfive"
+        }
+      ],
+      "location": "http://vb-e2e-wp",
+      "tags": [
+        "wordpress",
+        "wp-theme",
+        "inactive"
+      ]
+    },
+    {
+      "externalId": "vb-e2e-wp/wp/site/theme/twentytwentyfour",
+      "name": "Twenty Twenty-Four",
+      "kind": "wordpress",
+      "version": "1.7",
+      "keys": [
+        {
+          "kind": "wordpress",
+          "ecosystem": "wordpress-theme",
+          "package": "twentytwentyfour"
+        }
+      ],
+      "location": "http://vb-e2e-wp",
+      "tags": [
+        "wordpress",
+        "wp-theme"
+      ]
+    },
+    {
+      "externalId": "vb-e2e-wp/wp/site/theme/twentytwentythree",
+      "name": "Twenty Twenty-Three",
+      "kind": "wordpress",
+      "version": "1.8",
+      "keys": [
+        {
+          "kind": "wordpress",
+          "ecosystem": "wordpress-theme",
+          "package": "twentytwentythree"
+        }
+      ],
+      "location": "http://vb-e2e-wp",
+      "tags": [
+        "wordpress",
+        "wp-theme",
+        "inactive"
+      ]
+    },
+    {
+      "externalId": "vb-e2e-wp/wp/site/theme/vb-child",
+      "name": "VersionBell Child",
+      "kind": "wordpress",
+      "version": "1.0.0",
+      "keys": [
+        {
+          "kind": "wordpress",
+          "ecosystem": "wordpress-theme",
+          "package": "vb-child"
+        }
+      ],
+      "location": "http://vb-e2e-wp",
+      "tags": [
+        "wordpress",
+        "wp-theme"
+      ]
+    },
+    {
+      "externalId": "vb-e2e-wp/runtime/php",
+      "name": "PHP",
+      "kind": "product",
+      "version": "8.3.38",
+      "keys": [
+        {
+          "kind": "product",
+          "vendor": "php",
+          "product": "php"
+        }
+      ],
+      "location": "http://vb-e2e-wp",
+      "tags": [
+        "runtime"
+      ],
+      "eol": {
+        "product": "php",
+        "cycle": "8.3"
+      }
+    },
+    {
+      "externalId": "vb-e2e-wp/runtime/db",
+      "name": "MariaDB",
+      "kind": "product",
+      "version": "11.8.10",
+      "keys": [
+        {
+          "kind": "product",
+          "vendor": "mariadb",
+          "product": "mariadb"
+        }
+      ],
+      "location": "http://vb-e2e-wp",
+      "tags": [
+        "runtime"
+      ],
+      "eol": {
+        "product": "mariadb",
+        "cycle": "11.8"
+      }
+    }
+  ]
+}

@@ -1,0 +1,508 @@
+# Copyright (C) 2026 VersionBell
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-27T01:00:00+00:00\n"
+"Project-Id-Version: VersionBell Reporter 0.4.0\n"
+"Report-Msgid-Bugs-To: \n"
+"X-Domain: versionbell-reporter\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: versionbell-reporter.php:3
+msgid "VersionBell Reporter"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: versionbell-reporter.php:4
+msgid "https://versionbell.com/wordpress"
+msgstr ""
+
+#. Description of the plugin
+#: versionbell-reporter.php:5
+msgid "Sends this site's software inventory (WordPress core, plugins, themes, PHP and database versions) to VersionBell, which tells you when any of it has a known vulnerability. No content, users or settings leave the site."
+msgstr ""
+
+#. Author of the plugin
+#: versionbell-reporter.php:9
+msgid "VersionBell"
+msgstr ""
+
+#. Author URI of the plugin
+#: versionbell-reporter.php:10
+msgid "https://versionbell.com"
+msgstr ""
+
+#. translators: %s: the service's name.
+#: versionbell-reporter.php:1572
+#: versionbell-reporter.php:2174
+#, php-format
+msgid "%s Reporter"
+msgstr ""
+
+#: versionbell-reporter.php:1591
+msgid "Settings"
+msgstr ""
+
+#: versionbell-reporter.php:1627
+msgid "The API key is too long: check what was pasted."
+msgstr ""
+
+#: versionbell-reporter.php:1639
+msgid "Nothing was saved."
+msgstr ""
+
+#: versionbell-reporter.php:1650
+msgid "Settings saved."
+msgstr ""
+
+#: versionbell-reporter.php:1654
+msgid "A report will be sent in a few minutes, or now with Send now."
+msgstr ""
+
+#: versionbell-reporter.php:1702
+#: versionbell-reporter.php:1832
+msgid "Sorry, you are not allowed to do that."
+msgstr ""
+
+#: versionbell-reporter.php:1728
+msgid "This answer does not belong to your request. Press Connect again."
+msgstr ""
+
+#: versionbell-reporter.php:1733
+msgid "The permission has ended or was used already. Press Connect again."
+msgstr ""
+
+#. translators: %s: the service's name.
+#: versionbell-reporter.php:1736
+#, php-format
+msgid "%s could not be reached from this site. Try again in a few minutes."
+msgstr ""
+
+#: versionbell-reporter.php:1747
+msgid "Connected. The first list has been sent."
+msgstr ""
+
+#: versionbell-reporter.php:1748
+msgid "Connected. The first list could not be sent yet; the site tries again by itself."
+msgstr ""
+
+#. translators: %s: constant name.
+#: versionbell-reporter.php:1809
+#: versionbell-reporter.php:2419
+#: versionbell-reporter.php:2441
+#, php-format
+msgid "Set in wp-config.php by %s."
+msgstr ""
+
+#. translators: %s: the service's name.
+#: versionbell-reporter.php:1893
+#, php-format
+msgid "%s is not receiving this site's inventory."
+msgstr ""
+
+#. translators: %d: number of failed reports.
+#: versionbell-reporter.php:1895
+#, php-format
+msgid "The last %d report failed."
+msgid_plural "The last %d reports failed."
+msgstr[0] ""
+msgstr[1] ""
+
+#: versionbell-reporter.php:1898
+msgid "Open the settings"
+msgstr ""
+
+#: versionbell-reporter.php:1927
+msgid "no details given"
+msgstr ""
+
+#: versionbell-reporter.php:1932
+msgid "Another report is being sent right now. Try again in a minute."
+msgstr ""
+
+#. translators: %s: the connection error.
+#: versionbell-reporter.php:1935
+#, php-format
+msgid "Could not connect to the service: %s"
+msgstr ""
+
+#. translators: %s: the address the service redirected to.
+#: versionbell-reporter.php:1939
+#, php-format
+msgid "The service redirected the request to %s. Use that address as the service URL."
+msgstr ""
+
+#: versionbell-reporter.php:1942
+msgid "The service answered, but not with an inventory result. Check the service URL."
+msgstr ""
+
+#. translators: %s: the JSON error.
+#: versionbell-reporter.php:1946
+#, php-format
+msgid "The inventory could not be encoded as JSON: %s"
+msgstr ""
+
+#. translators: %s: number of components.
+#: versionbell-reporter.php:1950
+#, php-format
+msgid "The inventory has %s components, more than the service accepts at once."
+msgstr ""
+
+#. translators: %s: the PHP error.
+#: versionbell-reporter.php:1954
+#, php-format
+msgid "The inventory could not be built: %s"
+msgstr ""
+
+#. translators: %s: date and time.
+#: versionbell-reporter.php:1962
+#, php-format
+msgid "Next try: %s."
+msgstr ""
+
+#. translators: %s: the service's message.
+#: versionbell-reporter.php:1990
+#, php-format
+msgid "The service rejected the inventory: %s"
+msgstr ""
+
+#. translators: %s: the service's message.
+#: versionbell-reporter.php:1994
+#, php-format
+msgid "The API key was refused (%s). Check it, or create a new one."
+msgstr ""
+
+#. translators: %s: the service's message.
+#: versionbell-reporter.php:1997
+#, php-format
+msgid "Plan limit reached: %s"
+msgstr ""
+
+#. translators: %s: the service's message.
+#: versionbell-reporter.php:2000
+#, php-format
+msgid "The service does not take this site's inventory with this API key: %s"
+msgstr ""
+
+#: versionbell-reporter.php:2002
+msgid "There is no inventory API at this address. Check the service URL."
+msgstr ""
+
+#: versionbell-reporter.php:2004
+msgid "The inventory is too large for the service."
+msgstr ""
+
+#. translators: %s: the service's message.
+#: versionbell-reporter.php:2007
+#, php-format
+msgid "Too many requests: %s"
+msgstr ""
+
+#. translators: %s: the service's message.
+#: versionbell-reporter.php:2011
+#, php-format
+msgid "The service had a problem: %s"
+msgstr ""
+
+#: versionbell-reporter.php:2025
+msgid "Enter the service URL."
+msgstr ""
+
+#: versionbell-reporter.php:2027
+msgid "The service URL is not valid."
+msgstr ""
+
+#: versionbell-reporter.php:2029
+msgid "Enter the service URL: example.com addresses are only examples."
+msgstr ""
+
+#: versionbell-reporter.php:2031
+msgid "Enter an API key."
+msgstr ""
+
+#: versionbell-reporter.php:2033
+msgid "The saved API key can no longer be read, because the security keys in wp-config.php have changed. Enter it again."
+msgstr ""
+
+#: versionbell-reporter.php:2035
+msgid "Reports cannot be sent."
+msgstr ""
+
+#: versionbell-reporter.php:2047
+msgid "The service URL must start with https:// (or http:// for a test)."
+msgstr ""
+
+#: versionbell-reporter.php:2049
+msgid "The service URL must not contain a user name or password: the API key is the credential."
+msgstr ""
+
+#. translators: %s: the hosted service's address.
+#: versionbell-reporter.php:2052
+#, php-format
+msgid "The service URL must not contain \"?\" or \"#\": enter only its address, such as %s."
+msgstr ""
+
+#: versionbell-reporter.php:2054
+msgid "The service URL is not valid. It was not saved."
+msgstr ""
+
+#. translators: 1: date and time, 2: a duration such as "5 mins".
+#: versionbell-reporter.php:2067
+#, php-format
+msgid "%1$s (%2$s ago)"
+msgstr ""
+
+#. translators: 1: date and time, 2: a duration such as "5 mins".
+#: versionbell-reporter.php:2070
+#, php-format
+msgid "%1$s (in %2$s)"
+msgstr ""
+
+#. translators: 1-4: numbers of components, 5-6: numbers of findings.
+#: versionbell-reporter.php:2099
+#, php-format
+msgid "Components created %1$d, updated %2$d, unchanged %3$d, removed %4$d; findings opened %5$d, resolved %6$d."
+msgstr ""
+
+#. translators: %d: number of components.
+#: versionbell-reporter.php:2109
+#, php-format
+msgid "The service is still checking %d components: the findings will follow."
+msgstr ""
+
+#. translators: %d: number of components.
+#: versionbell-reporter.php:2143
+#, php-format
+msgid "Inventory sent: %d component."
+msgid_plural "Inventory sent: %d components."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: HTTP status code.
+#: versionbell-reporter.php:2151
+#, php-format
+msgid "Sending failed (HTTP %d)."
+msgstr ""
+
+#: versionbell-reporter.php:2151
+msgid "Sending failed."
+msgstr ""
+
+#: versionbell-reporter.php:2167
+msgid "Sorry, you are not allowed to access this page."
+msgstr ""
+
+#. translators: %s: the service's name.
+#: versionbell-reporter.php:2181
+#, php-format
+msgid "This plugin sends the list of software installed on this site (WordPress, its plugins and themes, the PHP and database versions) to %s once a day and a few minutes after every change, so that you are told when any of it has a known vulnerability. Nothing else leaves the site: no content, no users, no settings."
+msgstr ""
+
+#: versionbell-reporter.php:2194
+msgid "Connection"
+msgstr ""
+
+#: versionbell-reporter.php:2211
+msgid "Connect this site"
+msgstr ""
+
+#. translators: %s: the service's name.
+#: versionbell-reporter.php:2224
+#, php-format
+msgid "Press Connect and sign in to %s. This site then sends the names and versions of its plugins and themes, and the versions of WordPress, PHP and the database. Nothing on your site is changed."
+msgstr ""
+
+#: versionbell-reporter.php:2230
+msgid "Connect"
+msgstr ""
+
+#: versionbell-reporter.php:2232
+msgid "I have a key"
+msgstr ""
+
+#. translators: %s: the name of the system in the service.
+#: versionbell-reporter.php:2248
+#, php-format
+msgid "Connected as %s."
+msgstr ""
+
+#: versionbell-reporter.php:2250
+msgid "Connected."
+msgstr ""
+
+#: versionbell-reporter.php:2255
+msgid "Connect again"
+msgstr ""
+
+#: versionbell-reporter.php:2288
+msgid "Status"
+msgstr ""
+
+#: versionbell-reporter.php:2291
+msgid "Reporting"
+msgstr ""
+
+#: versionbell-reporter.php:2295
+msgid "Active."
+msgstr ""
+
+#: versionbell-reporter.php:2297
+msgid "Not active."
+msgstr ""
+
+#: versionbell-reporter.php:2300
+msgid "The service URL uses http://: the API key travels unencrypted. Use https:// unless this is a test."
+msgstr ""
+
+#: versionbell-reporter.php:2306
+msgid "Last report"
+msgstr ""
+
+#: versionbell-reporter.php:2310
+msgid "None yet."
+msgstr ""
+
+#. translators: %d: number of components.
+#: versionbell-reporter.php:2316
+#, php-format
+msgid "%d component."
+msgid_plural "%d components."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: the service's name.
+#: versionbell-reporter.php:2321
+#, php-format
+msgid "Open in %s"
+msgstr ""
+
+#: versionbell-reporter.php:2328
+msgid "Last error"
+msgstr ""
+
+#: versionbell-reporter.php:2332
+msgid "None."
+msgstr ""
+
+#: versionbell-reporter.php:2341
+msgid "(a later report succeeded)"
+msgstr ""
+
+#. translators: %d: number of failed reports.
+#: versionbell-reporter.php:2344
+#, php-format
+msgid "%d automatic report in a row has failed."
+msgid_plural "%d automatic reports in a row have failed."
+msgstr[0] ""
+msgstr[1] ""
+
+#: versionbell-reporter.php:2351
+msgid "Next report"
+msgstr ""
+
+#. translators: %s: date and time.
+#: versionbell-reporter.php:2356
+#, php-format
+msgid "Pending: %s."
+msgstr ""
+
+#. translators: %s: date and time.
+#: versionbell-reporter.php:2360
+#, php-format
+msgid "Daily: %s."
+msgstr ""
+
+#: versionbell-reporter.php:2362
+msgid "The daily report is overdue: WP-Cron does not seem to run on this site. It runs when somebody visits the site: with very few visits, let the server call wp-cron.php every 15 minutes."
+msgstr ""
+
+#: versionbell-reporter.php:2365
+msgid "The daily report is not scheduled yet: it will be on the next admin page view."
+msgstr ""
+
+#: versionbell-reporter.php:2368
+msgid "DISABLE_WP_CRON is set: reports run only if a system cron job calls wp-cron.php."
+msgstr ""
+
+#: versionbell-reporter.php:2374
+msgid "Installed as"
+msgstr ""
+
+#. translators: %s: plugin version.
+#: versionbell-reporter.php:2379
+#, php-format
+msgid "Must-use plugin, version %s."
+msgstr ""
+
+#. translators: %s: plugin version.
+#: versionbell-reporter.php:2382
+#, php-format
+msgid "Plugin, version %s."
+msgstr ""
+
+#: versionbell-reporter.php:2393
+msgid "Send now"
+msgstr ""
+
+#: versionbell-reporter.php:2412
+msgid "Service URL"
+msgstr ""
+
+#. translators: %s: the service's name.
+#: versionbell-reporter.php:2422
+#, php-format
+msgid "The address you open %s at, without any path."
+msgstr ""
+
+#: versionbell-reporter.php:2429
+msgid "API key"
+msgstr ""
+
+#. translators: 1: constant name, 2: the last 4 characters of the key.
+#: versionbell-reporter.php:2438
+#, php-format
+msgid "Set in wp-config.php by %1$s (ending in %2$s)."
+msgstr ""
+
+#. translators: %s: the last 4 characters of the key.
+#: versionbell-reporter.php:2449
+#, php-format
+msgid "A key ending in %s is saved. Leave the field empty to keep it."
+msgstr ""
+
+#: versionbell-reporter.php:2451
+msgid "A key is saved. Leave the field empty to keep it."
+msgstr ""
+
+#. translators: %s: the service's name.
+#: versionbell-reporter.php:2456
+#, php-format
+msgid "Create it in %s under API & MCP: choose \"Sending inventories\"."
+msgstr ""
+
+#: versionbell-reporter.php:2461
+msgid "Remove the saved key"
+msgstr ""
+
+#: versionbell-reporter.php:2468
+msgid "Save"
+msgstr ""
+
+#: versionbell-reporter.php:2478
+msgid "What is sent"
+msgstr ""
+
+#: versionbell-reporter.php:2479
+msgid "For WordPress, each plugin (active or not, must-use ones included) and each theme: its name, folder name and version. For a theme, also whether it has a folder whose name begins with \"page-\", which one flaw of WordPress needs. Then the PHP version and the database server and its version. The project is this site's address. Nothing else: no content, no users, no settings, no other URLs."
+msgstr ""
+
+#: versionbell-reporter.php:2481
+msgid "Show the data of the next report"
+msgstr ""
