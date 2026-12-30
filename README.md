@@ -17,7 +17,7 @@ The plugin only reads. It installs no updates, changes none of your files, and a
 
 1. Download `versionbell-reporter.zip` from the [latest release](https://github.com/versionbell/versionbell-wordpress/releases/latest). Do not unpack it.
 2. In your site, open **Plugins › Add Plugin › Upload Plugin**, choose the file, install it and activate it.
-3. Open **Settings › VersionBell**, press **Connect**, and then **Allow** on VersionBell. You sign in there, or open an account, free for one system. You do not have to copy a key.
+3. Open **Settings › VersionBell**, press **Connect**, and then **Allow** on VersionBell. You sign in there, or open an account, free for 3 systems. You do not have to copy a key.
 
 The first list is sent at once. What it has is shown in VersionBell without an alert; you are alerted to what comes after. From then on the plugin reports once a day, and a few minutes after something was installed, updated or deleted. It needs WordPress 5.8 and PHP 7.4, or newer.
 
